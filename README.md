@@ -1,6 +1,8 @@
 # messaging-architecture-guide
 A structured framework for building product messaging that resonates with technical and enterprise audiences
 
+# Messaging Architecture Guide
+### A structured framework for building product messaging that resonates with technical and enterprise audiences
 ---
 
 > **A practical methodology for translating complex product capability into clear, compelling narratives — built for PMMs who need messaging that works across multiple personas, channels, and stages of the buying journey.**
