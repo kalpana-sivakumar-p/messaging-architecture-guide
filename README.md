@@ -5,7 +5,7 @@ A structured framework for building product messaging that resonates with techni
 ### A structured framework for building product messaging that resonates with technical and enterprise audiences
 ---
 
-> **A practical methodology for translating complex product capability into clear, compelling narratives — built for PMMs who need messaging that works across multiple personas, channels, and stages of the buying journey.**
+> **A practical methodology for translating complex product capability into clear, compelling narratives built for PMMs who need messaging that works across multiple personas, channels, and stages of the buying journey.**
 
 ---
 
@@ -140,7 +140,7 @@ at scale"
 
 ### 2.1 Primary and Supporting Value Props
 
-Most products deliver multiple types of value. Structure them deliberately — a primary value proposition supported by secondary proof points, not a flat list of equal claims.
+Most products deliver multiple types of value. Structure them deliberately, a primary value proposition supported by secondary proof points, not a flat list of equal claims.
 
 ```
 PRIMARY VALUE PROPOSITION
@@ -157,7 +157,7 @@ PRIMARY VALUE PROPOSITION
     └── Differentiates on a dimension competitors don't own
 ```
 
-**Why this structure matters:** When everything is emphasised, nothing is. A clear hierarchy gives sales reps a natural conversation flow and ensures your most important claim lands first — before a buyer's attention drops.
+**Why this structure matters:** When everything is emphasised, nothing is. A clear hierarchy gives sales reps a natural conversation flow and ensures your most important claim lands first before a buyer's attention drops.
 
 ---
 
@@ -191,7 +191,7 @@ If no — rewrite in their language, not yours.
 
 In enterprise B2B, a single buying decision typically involves 4–8 stakeholders across different functions. Each persona has different priorities, different fears, and different definitions of success. A single message that tries to speak to all of them speaks to none of them.
 
-The goal is not to create entirely different positioning for each persona — it's to adapt the same core message to resonate with each stakeholder's specific context.
+The goal is not to create entirely different positioning for each persona, it's to adapt the same core message to resonate with each stakeholder's specific context.
 
 ---
 
@@ -241,7 +241,7 @@ Use this to ensure consistency across your buying committee while maintaining re
 
 ### 4.1 Adapting Messaging by Channel
 
-Your core positioning stays consistent. How you express it changes by channel — different formats, different lengths, different tones.
+Your core positioning stays consistent. How you express it changes by channel: different formats, different lengths, different tones.
 
 | Channel | Length | Tone | Primary goal | Key constraint |
 |---|---|---|---|---|
@@ -257,7 +257,7 @@ Your core positioning stays consistent. How you express it changes by channel �
 
 ### 4.2 Homepage Messaging Framework
 
-The homepage has the hardest messaging job — it needs to communicate your positioning to multiple personas in under 8 seconds.
+The homepage has the hardest messaging job. It needs to communicate your positioning to multiple personas in under 8 seconds.
 
 ```
 ABOVE THE FOLD
@@ -385,7 +385,7 @@ Run this quarterly to identify where your messaging needs refreshing:
 
 ### 5.3 Message Validation with Sales
 
-Sales reps are your most valuable source of messaging feedback. They're in live conversations with buyers every day — they know what lands and what doesn't faster than any A/B test.
+Sales reps are your most valuable source of messaging feedback. They're in live conversations with buyers every day, they know what lands and what doesn't faster than any A/B test.
 
 **Build a feedback loop:**
 
@@ -416,16 +416,16 @@ Monthly sales <> PMM sync agenda:
 Resist the urge to communicate everything your product does. Pick the most important thing and make it impossible to misunderstand.
 
 **2. The buyer is always the hero**
-Your product is not the hero of the story — the buyer is. Position your product as the enabler of their success, not the star of the show.
+Your product is not the hero of the story, the buyer is. Position your product as the enabler of their success, not the star of the show.
 
 **3. Specificity builds trust**
 Vague claims ("powerful", "seamless", "best-in-class") erode credibility. Specific, evidenced claims build it. "Reduces onboarding time by 40%" is always stronger than "faster onboarding."
 
 **4. Messaging is never finished**
-Markets shift, products evolve, competitors move. Treat messaging as a living document with a regular review cadence — not a deliverable with a completion date.
+Markets shift, products evolve, competitors move. Treat messaging as a living document with a regular review cadence, not a deliverable with a completion date.
 
 **5. Consistency compounds**
-Every time a buyer encounters your product — ad, email, sales call, website, onboarding — they should hear the same story told in the same way. Inconsistency creates doubt. Consistency creates conviction.
+Every time a buyer encounters your product (ad, email, sales call, website, onboarding), they should hear the same story told in the same way. Inconsistency creates doubt. Consistency creates conviction.
 
 ---
 
